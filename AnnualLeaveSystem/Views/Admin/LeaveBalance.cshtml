@@ -1,0 +1,63 @@
+@model IEnumerable<ApplicationUser>
+@{
+    ViewData["Title"] = "Leave Balances";
+}
+
+<h2><i class="fas fa-calendar-alt"></i> Leave Balances</h2>
+
+<div class="mb-3">
+    <form asp-action="ResetLeaveBalance" method="post" class="form-inline">
+        <label class="mr-2">Reset all balances to:</label>
+        <input type="number" name="defaultDays" value="14" class="form-control mr-2" style="width:100px;" />
+        <button type="submit" class="btn btn-warning" onclick="return confirm('Reset all leave balances?');">
+            <i class="fas fa-sync"></i> Reset All Balances
+        </button>
+    </form>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Department</th>
+                        <th>Leave Balance</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr>
+                            <td>@user.FullName</td>
+                            <td>@user.Department</td>
+                            <td><strong>@user.AnnualLeaveBalance days</strong></td>
+                            <td>
+                                @if (user.AnnualLeaveBalance <= 0)
+                                {
+                                    <span class="badge badge-danger">No Balance</span>
+                                }
+                                else if (user.AnnualLeaveBalance <= 5)
+                                {
+                                    <span class="badge badge-warning">Low</span>
+                                }
+                                else
+                                {
+                                    <span class="badge badge-success">Available</span>
+                                }
+                            </td>
+                            <td>
+                                <a asp-action="EditUser" asp-route-id="@user.Id" class="btn btn-sm btn-primary">
+                                    <i class="fas fa-edit"></i> Adjust
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

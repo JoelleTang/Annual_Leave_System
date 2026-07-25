@@ -1,0 +1,33 @@
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.deps.json
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.json
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.dev.json
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csproj.CoreCompileInputs.cache
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfoInputs.cache
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfo.cs
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb
+C:\Users\hl_ta\Downloads\AnnualLeaveSystem\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csprojAssemblyReference.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.deps.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.dev.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csprojAssemblyReference.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csproj.CoreCompileInputs.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfoInputs.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfo.cs
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.deps.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.runtimeconfig.dev.json
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\bin\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csprojAssemblyReference.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.csproj.CoreCompileInputs.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfoInputs.cache
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.AssemblyInfo.cs
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.dll
+D:\My Computer\Documents\Sunway IT homework\Enterprise Application Development\Final Assement\AnnualLeaveSystem\obj\Debug\netcoreapp2.0\AnnualLeaveSystem.pdb

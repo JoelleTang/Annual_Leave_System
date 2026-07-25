@@ -1,0 +1,90 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="jumbotron">
+    <h1 class="display-4"><i class="fas fa-calendar-alt"></i> Welcome to Annual Leave System</h1>
+    <p class="lead">Manage your annual leave requests efficiently and effectively.</p>
+    <hr class="my-4">
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <p>You are logged in as <strong>@ViewBag.UserFullName</strong> (@User.Identity.Name)</p>
+
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card text-white bg-info">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-calendar-check"></i> Leave Balance</h5>
+                        <h2>@ViewBag.LeaveBalance days</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-white bg-primary">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-users"></i> Total Users</h5>
+                        <h2>@ViewBag.TotalUsers</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-white bg-warning">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-clock"></i> Pending Requests</h5>
+                        <h2>@ViewBag.PendingRequests</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-white bg-success">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-check"></i> Approved Requests</h5>
+                        <h2>@ViewBag.ApprovedRequests</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="mt-4">
+            <a class="btn btn-primary btn-lg" href="@Url.Action("Create", "LeaveRequest")" role="button">
+                <i class="fas fa-plus"></i> Apply for Leave
+            </a>
+            <a class="btn btn-secondary btn-lg" href="@Url.Action("Index", "LeaveRequest")" role="button">
+                <i class="fas fa-list"></i> View My Requests
+            </a>
+        </p>
+    }
+    else
+    {
+        <p>Please login to access the system.</p>
+        <a class="btn btn-primary btn-lg" href="@Url.Action("Login", "Account")" role="button">Login</a>
+    }
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-paper-plane"></i> Easy Submission</h5>
+                <p class="card-text">Submit your leave requests quickly with our user-friendly interface.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-check-double"></i> Quick Approval</h5>
+                <p class="card-text">Managers can review and approve requests efficiently.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-chart-line"></i> Track Progress</h5>
+                <p class="card-text">Monitor your leave balance and request status in real-time.</p>
+            </div>
+        </div>
+    </div>
+</div>

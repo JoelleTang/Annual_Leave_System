@@ -1,0 +1,75 @@
+@model LeaveRequest
+@{
+    ViewData["Title"] = "Leave Request Details";
+}
+
+<h2><i class="fas fa-info-circle"></i> Leave Request Details</h2>
+
+<div class="card">
+    <div class="card-body">
+        <dl class="row">
+            @if (User.IsInRole("Admin") || User.IsInRole("Manager"))
+            {
+                <dt class="col-sm-3">Employee:</dt>
+                <dd class="col-sm-9">@Model.User.FullName (@Model.User.Department)</dd>
+            }
+            
+            <dt class="col-sm-3">Leave Type:</dt>
+            <dd class="col-sm-9">@Model.LeaveType</dd>
+            
+            <dt class="col-sm-3">Start Date:</dt>
+            <dd class="col-sm-9">@Model.StartDate.ToString("dd MMM yyyy")</dd>
+            
+            <dt class="col-sm-3">End Date:</dt>
+            <dd class="col-sm-9">@Model.EndDate.ToString("dd MMM yyyy")</dd>
+            
+            <dt class="col-sm-3">Number of Days:</dt>
+            <dd class="col-sm-9"><strong>@Model.NumberOfDays</strong></dd>
+            
+            <dt class="col-sm-3">Reason:</dt>
+            <dd class="col-sm-9">@Model.Reason</dd>
+            
+            <dt class="col-sm-3">Status:</dt>
+            <dd class="col-sm-9">
+                @if (Model.Status == "Pending")
+                {
+                    <span class="badge badge-warning text-white">Pending</span>
+                }
+                else if (Model.Status == "Approved")
+                {
+                    <span class="badge badge-success">Approved</span>
+                }
+                else if (Model.Status == "Rejected")
+                {
+                    <span class="badge badge-danger">Rejected</span>
+                }
+                else
+                {
+                    <span class="badge badge-secondary">Withdrawn</span>
+                }
+            </dd>
+            
+            <dt class="col-sm-3">Submitted Date:</dt>
+            <dd class="col-sm-9">@Model.SubmittedDate.ToString("dd MMM yyyy HH:mm")</dd>
+            
+            @if (Model.ProcessedDate.HasValue)
+            {
+                <dt class="col-sm-3">Processed Date:</dt>
+                <dd class="col-sm-9">@Model.ProcessedDate.Value.ToString("dd MMM yyyy HH:mm")</dd>
+                
+                <dt class="col-sm-3">Processed By:</dt>
+                <dd class="col-sm-9">@Model.ProcessedBy</dd>
+                
+                @if (!string.IsNullOrEmpty(Model.ManagerComments))
+                {
+                    <dt class="col-sm-3">Manager Comments:</dt>
+                    <dd class="col-sm-9">@Model.ManagerComments</dd>
+                }
+            }
+        </dl>
+        
+        <a asp-action="Index" class="btn btn-secondary">
+            <i class="fas fa-arrow-left"></i> Back to List
+        </a>
+    </div>
+</div>

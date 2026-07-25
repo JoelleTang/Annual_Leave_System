@@ -1,0 +1,60 @@
+@model IEnumerable<ApplicationUser>
+@{
+    ViewData["Title"] = "User Management";
+}
+
+<h2><i class="fas fa-users"></i> User Management</h2>
+
+<div class="row mb-3">
+    <div class="col-md-12">
+        <form asp-action="UserList" method="get" class="form-inline">
+            <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" class="form-control mr-2" placeholder="Search..." style="width:300px;" />
+            <button type="submit" class="btn btn-primary mr-2"><i class="fas fa-search"></i> Search</button>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-success">
+                <i class="fas fa-user-plus"></i> Create User
+            </a>
+        </form>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Leave Balance</th>
+                        <th>Created</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr>
+                            <td>@user.FullName</td>
+                            <td>@user.Email</td>
+                            <td>@user.Department</td>
+                            <td>@user.AnnualLeaveBalance days</td>
+                            <td>@user.CreatedDate.ToString("dd MMM yyyy")</td>
+                            <td>
+                                <a asp-action="UserDetails" asp-route-id="@user.Id" class="btn btn-sm btn-info" title="View">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a asp-action="EditUser" asp-route-id="@user.Id" class="btn btn-sm btn-warning" title="Edit">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-action="DeleteUser" asp-route-id="@user.Id" class="btn btn-sm btn-danger" title="Delete">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

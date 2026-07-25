@@ -1,0 +1,97 @@
+@model ApplicationUser
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<h2><i class="fas fa-user"></i> User Details</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5>User Information</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-4">Full Name:</dt>
+                    <dd class="col-sm-8">@Model.FullName</dd>
+                    
+                    <dt class="col-sm-4">Email:</dt>
+                    <dd class="col-sm-8">@Model.Email</dd>
+                    
+                    <dt class="col-sm-4">Department:</dt>
+                    <dd class="col-sm-8">@Model.Department</dd>
+                    
+                    <dt class="col-sm-4">Role:</dt>
+                    <dd class="col-sm-8">@ViewBag.Roles</dd>
+                    
+                    <dt class="col-sm-4">Leave Balance:</dt>
+                    <dd class="col-sm-8"><strong>@Model.AnnualLeaveBalance days</strong></dd>
+                    
+                    <dt class="col-sm-4">Created Date:</dt>
+                    <dd class="col-sm-8">@Model.CreatedDate.ToString("dd MMM yyyy")</dd>
+                </dl>
+                
+                <a asp-action="EditUser" asp-route-id="@Model.Id" class="btn btn-warning">
+                    <i class="fas fa-edit"></i> Edit
+                </a>
+                <a asp-action="UserList" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5>Leave Request History</h5>
+            </div>
+            <div class="card-body">
+                @if (ViewBag.LeaveRequests != null && ((IEnumerable<LeaveRequest>)ViewBag.LeaveRequests).Any())
+                {
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Dates</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var req in (IEnumerable<LeaveRequest>)ViewBag.LeaveRequests)
+                            {
+                                <tr>
+                                    <td>@req.LeaveType</td>
+                                    <td>@req.StartDate.ToString("dd MMM") - @req.EndDate.ToString("dd MMM")</td>
+                                    <td>
+                                        @if (req.Status == "Approved")
+                                        {
+                                            <span class="badge badge-success">@req.Status</span>
+                                        }
+                                        else if (req.Status == "Rejected")
+                                        {
+                                            <span class="badge badge-danger">@req.Status</span>
+                                        }
+                                        else if (req.Status == "Pending")
+                                        {
+                                            <span class="badge badge-warning">@req.Status</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge badge-secondary">@req.Status</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p class="text-center">No leave requests yet.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
